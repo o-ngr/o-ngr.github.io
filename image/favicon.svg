@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 864" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 864">
   <rect width="848" height="864" fill="#141313"/>
   <path fill="#fff" d="M84 432A340 340 0 0 1 759.4 376H690.2A272 272 0 0 0 152 432Z"/>
   <path fill="#fff" d="M182 446A148 148 0 0 1 478 446V767.7A340 340 0 0 1 410 771.7V446A80 80 0 0 0 250 446V724.1A340 340 0 0 1 182 670.8Z"/>
   <path fill="#fff" d="M524 422H763.9A340 340 0 0 1 759 490H524Z"/>
   <path fill="#c5382a" d="M757.5 498A340 340 0 0 1 524 757V685A272 272 0 0 0 687.9 498Z"/>
+</svg>
