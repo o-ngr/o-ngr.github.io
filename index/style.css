@@ -588,14 +588,46 @@ body {
   grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
   gap:2rem;
 }
+.footer-brand {
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  margin-bottom:.85rem;
+}
+.footer-icon {
+  width:24px;
+  height:24px;
+  object-fit:contain;
+  flex-shrink:0;
+}
 .footer-logo {
   font-family:'Shippori Mincho',serif;
   font-size:1.4rem;
   font-weight:700;
   color:var(--t2);
   letter-spacing:.2em;
+  line-height:1;
+}
+.footer-banner-link {
   display:block;
-  margin-bottom:.8rem;
+  max-width:240px;
+  margin-bottom:.9rem;
+  border-radius:var(--r-sm);
+  overflow:hidden;
+  border:1px solid var(--line);
+  transition:border-color var(--tr), transform var(--tr), box-shadow var(--tr);
+}
+.footer-banner-link:hover {
+  border-color:var(--red-deep);
+  transform:translateY(-1px);
+  box-shadow:var(--shadow-sm);
+}
+.footer-banner {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1200 / 630;
+  object-fit:cover;
 }
 .ft { font-size:.84rem; color:var(--t2); line-height:1.9; font-weight:400; }
 .ft a { color:var(--red); text-decoration:none; }
